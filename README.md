@@ -9,14 +9,14 @@
 
 ### 👨‍💻 Sobre mí
 
-- 🔭 Actualmente trabajo en **la NASA**
-- 🌱 Estoy aprendiendo **Desarrollo de apps mobiles**
-- 👯 Busco colaborar en **proyectos de código abierto relacionados con industria agropercuaria**
-- 💬 Pregúntame sobre **Java, Javascript, C, C++ y C# **
+-  Actualmente soy estudiante de Duoc Uc
+-  Estoy aprendiendo **Desarrollo de apps mobiles**
+-  Busco colaborar en **proyectos de código abierto relacionados con industria agropercuaria**
+  
 
 ---
 
-### 🛠️ Tecnologías y Herramientas
+###  Tecnologías y Herramientas
 
 <p align="left">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
